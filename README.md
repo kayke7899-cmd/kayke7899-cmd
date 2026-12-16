@@ -1,14 +1,13 @@
 <!--
   README de perfil — kayke7899-cmd
   Tema: Cyberpunk Neon | Terminal futurista / *nix
-  Dica: personalize os links de contato antes de publicar.
 -->
 
 <div align="center">
 
 # `KAYKE AUGUSTO`
 
-### `BACK-END JAVA` · `ADS` · `LINUX`
+### `BACK-END JAVA` · `SPRING BOOT` · `POSTGRESQL`
 
 <a href="https://www.linkedin.com/in/kayke-augusto-473264413">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -31,12 +30,12 @@
 kayke@dev:~$ whoami --verbose
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
-☕ Foco em Java e Programação Orientada a Objetos.
+☕ Foco em Java, Spring Boot e PostgreSQL.
 🐧 Interessado em Linux, redes e segurança.
 🎯 Em busca de uma oportunidade de estágio em TI.
 ```
 
-Gosto de entender como as coisas funcionam por trás do código. Tenho estudado Java, orientação a objetos, organização de projetos em camadas e modelagem de sistemas com UML.
+Gosto de entender como as coisas funcionam por trás do código. Tenho uma base em Java, orientação a objetos, organização de projetos em camadas e modelagem de sistemas com UML. Agora estou aprofundando Spring Boot, APIs REST e PostgreSQL em projetos back-end.
 
 Meu objetivo é desenvolver uma base sólida em back-end, aprender boas práticas de programação e transformar conhecimento em projetos práticos.
 
@@ -54,11 +53,11 @@ public final class Desenvolvedor {
 
     public Desenvolvedor() {
         this.nome = "Kayke Augusto";
-        this.foco = "Back-end com Java";
+        this.foco = "Back-end com Java e Spring Boot";
         this.estudandoAgora = List.of(
-            "Collections",
             "Spring Boot",
-            "JUnit"
+            "APIs REST",
+            "PostgreSQL"
         );
     }
 
@@ -97,9 +96,13 @@ sobrecarga = métodos e construtores
 arquitetura = model, repository, service
 modelagem = UML e regras de negócio
 
+[estudando_agora]
+backend = Spring Boot e APIs REST
+dados = PostgreSQL, SQL e modelagem relacional
+
 [proximos_passos]
-backend = Spring Boot, APIs REST, JUnit, Maven
-dados = SQL e modelagem relacional
+testes = JUnit e testes automatizados
+build = Maven
 infra = Shell Script, redes e administração Linux
 ```
 
@@ -108,6 +111,8 @@ infra = Shell Script, redes e administração Linux
 <div align="center">
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -119,14 +124,13 @@ infra = Shell Script, redes e administração Linux
 
 </div>
 
-**Na fila de estudos:**
+**Também em estudo:**
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Spring_Boot-414868?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot — em estudo">
 <img src="https://img.shields.io/badge/Maven-414868?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven — em estudo">
 <img src="https://img.shields.io/badge/JUnit-414868?style=flat-square&logo=junit5&logoColor=white" alt="JUnit — em estudo">
-<img src="https://img.shields.io/badge/SQL-414868?style=flat-square&logo=mysql&logoColor=white" alt="SQL — em estudo">
+<img src="https://img.shields.io/badge/SQL-414868?style=flat-square&logo=postgresql&logoColor=white" alt="SQL — em estudo">
 
 </div>
 
@@ -174,6 +178,7 @@ sistema-laboratorio/
 | [sistema_de_cadastro_de_usuario](https://github.com/kayke7899-cmd/sistema_de_cadastro_de_usuario) | Cadastro e validação de usuários em console. | Python |
 | [Sistema-de-Acesso-Administrativo](https://github.com/kayke7899-cmd/-Sistema-de-Acesso-Administrativo) | Controle de acesso e autenticação de administrador. | Python |
 | [Projetos-de-cadastros](https://github.com/kayke7899-cmd/Projetos-de-cadastros) | Exercícios de lógica, laços e estruturas de decisão. | Python |
+| [Atvidade-_JS](https://github.com/kayke7899-cmd/Atvidade-_JS) | Exercícios de funções, parâmetros, retorno e estruturas de decisão. | JavaScript · Node.js |
 
 [ Ver todos os repositórios ](https://github.com/kayke7899-cmd?tab=repositories)
 
@@ -192,9 +197,9 @@ sistema-laboratorio/
 - [ ] Java Collections
 - [ ] Maven e organização de build
 - [ ] JavaScript e manipulação do DOM
-- [ ] Spring Boot e APIs REST
+- [ ] Spring Boot e APIs REST — em andamento
 - [ ] Testes automatizados com JUnit
-- [ ] SQL e modelagem de dados
+- [ ] SQL, PostgreSQL e modelagem de dados — em andamento
 - [ ] Shell Script e redes
 - [ ] Administração Linux
 - [ ] Segurança de aplicações
@@ -213,7 +218,7 @@ sistema-laboratorio/
 
 <div align="center">
 
-**Aberto a oportunidades de estágio em TI e a trocar ideias sobre Java, Linux e back-end.**
+**Aberto a oportunidades de estágio em TI e a trocar ideias sobre Java, Spring Boot, PostgreSQL e back-end.**
 
 <a href="https://www.linkedin.com/in/kayke-augusto-473264413">
   <img src="https://img.shields.io/badge/LinkedIn-Vamos%20conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Vamos conversar pelo LinkedIn">
