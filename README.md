@@ -167,6 +167,38 @@ sistema-laboratorio/
 - [Código-fonte do projeto](https://github.com/kayke7899-cmd/Sistema-de-laboratorio-)
 - [Documentação UML](https://github.com/kayke7899-cmd/Sistema-de-laboratorio-#readme)
 
+### 🎓 Gestão Escolar
+
+**Java · POO · Lógica de Programação · Projeto de estudos**
+
+Sistema de gestão escolar em console para cadastrar alunos e funcionários, buscar registros e aplicar regras de negócio, como impedir matrícula e registro funcional duplicados.
+
+```text
+Gestao-Escolar/
+└── src/escola/
+    ├── Pessoa.java      # Classe abstrata com o método papel()
+    ├── Aluno.java       # Matrícula, curso, equals() e hashCode()
+    ├── Professor.java   # Docente vinculado a um coordenador
+    ├── Coordenador.java # Gestão dos professores vinculados
+    ├── Escola.java      # Cadastros, buscas e regras de negócio
+    └── Main.java        # Menu e entrada de dados no terminal
+```
+
+**Funcionalidades implementadas:**
+
+| Área | Funcionalidade |
+|---|---|
+| Alunos | Cadastrar, buscar pela matrícula e listar por curso, ordenados pelo nome |
+| Equipe | Contratar professor e bibliotecário, cadastrar coordenador e definir o diretor |
+| Vínculos | Vincular professores a um coordenador, sem duplicar o vínculo |
+| Consultas | Buscar funcionário pelo registro funcional e listar toda a equipe |
+| Regras | Impedir matrícula e registro funcional duplicados e tratar entradas inválidas |
+
+**Conceitos aplicados:** abstração, herança, encapsulamento e polimorfismo, coleções com `Map` e `List`, `Optional`, streams com `filter`, `sorted` e `toList`, `enum`, `BigDecimal`, `LocalDate` e exceções personalizadas. Os dados ficam apenas em memória, sem banco de dados, API ou interface gráfica.
+
+- [Código-fonte do projeto](https://github.com/kayke7899-cmd/Gestao-Escolar)
+- [Documentação do projeto](https://github.com/kayke7899-cmd/Gestao-Escolar#readme)
+
 ### Outros projetos
 
 | Repositório | Descrição | Tecnologias |
